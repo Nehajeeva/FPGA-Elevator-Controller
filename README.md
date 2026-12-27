@@ -92,8 +92,6 @@ The following diagram represents the state transitions of the elevator controlle
 
 ## 10. Design Code
 
-**File:** `Source/elevator.v`
-
 ```verilog
 `timescale 1ns / 1ps
 
@@ -181,8 +179,6 @@ endmodule
 ```
 
 ## 11. Testbench Code
-
-**File:** `Source/elevator_tb.v`
 
 ```verilog
 `timescale 1ns / 1ps
