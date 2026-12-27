@@ -6,7 +6,7 @@ This project implements a **4-Floor Elevator Control System** using Verilog HDL 
 The system controls elevator movement between four floors based on the requested floor. It supports upward movement, downward movement, door opening, and door closing.
 
 The design is simulated using Xilinx Vivado and implemented on an FPGA development board.
-![Uploading WhatsApp Image 2026-12-27 at 9.11.27 PM.jpeg…]()
+![Elevator State Diagram](Image/State%20Diagram.png)
 
 
 ## 2. Problem Statement
