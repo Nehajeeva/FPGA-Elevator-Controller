@@ -4,9 +4,9 @@
 This project implements a **4-Floor Elevator Control System** using Verilog HDL and a Finite State Machine (FSM).
 
 The system controls elevator movement between four floors based on the requested floor. It supports upward movement, downward movement, door opening, and door closing.
+![Boolean FPGA Board](Image/WhatsApp%20Image%202026-12-27%20at%209.11.27%20PM.webp)
+he design is simulated using Xilinx Vivado and implemented on an FPGA development board.
 
-The design is simulated using Xilinx Vivado and implemented on an FPGA development board.
-![Elevator State Diagram](Image/State%20Diagram.png)
 
 
 ## 2. Problem Statement
