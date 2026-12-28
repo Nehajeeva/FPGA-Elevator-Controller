@@ -232,7 +232,7 @@ The simulation verifies:
 - Floor transitions.
 - FSM state transitions.
 
-**Waveform Configuration:** ![Behavioural Waveform](Image/BehaviouralWaveform.jpeg)
+**Waveform Configuration:** ![Behavioural Waveform](Image/BehaviouralWaveform.png)
 
 The Simulation folder also contains the behavioral waveform screenshot.
 
