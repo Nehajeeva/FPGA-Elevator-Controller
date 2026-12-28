@@ -9,7 +9,6 @@ The system controls elevator movement between four floors based on the requested
 
 he design is simulated using Xilinx Vivado and implemented on an FPGA development board.
 
-[FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
 
 ## 2. Problem Statement
 
@@ -243,7 +242,8 @@ The Simulation folder also contains the behavioral waveform screenshot.
 The design is implemented on the Boolean FPGA Development Board using Xilinx Vivado.
 
 **FPGA Hardware Demonstration** 
-[FPGA Implementation Video](Source/elevator_fpga_demo_final.mp4)
+
+[FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
 
 **Implementation Steps:**
 1. RTL design creation.
