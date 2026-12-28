@@ -198,8 +198,10 @@ end
 
 endmodule
 ```
+
 ### 🚀 17.  FPGA Hardware Demonstration
 [FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
+
 
 ## 🧪 18. Testbench Code
 
