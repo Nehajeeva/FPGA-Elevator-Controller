@@ -232,7 +232,7 @@ The simulation verifies:
 - Floor transitions.
 - FSM state transitions.
 
-**Waveform Configuration:** `Simulation/elevator_tb_behav.wcfg`
+**Waveform Configuration:** ![Behavioural Waveform](Image/BehaviouralWaveform.jpeg)
 
 The Simulation folder also contains the behavioral waveform screenshot.
 
