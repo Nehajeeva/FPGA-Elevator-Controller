@@ -251,7 +251,7 @@ The design is implemented on the Boolean FPGA Development Board using Xilinx Viv
 6. Bitstream generation.
 7. FPGA programming and hardware verification.
 
-**Constraints File:** `Constraints/constraints.xdc`
+**Constraints File:**  ![FPGA Implementation](Image/FPGA%20Implementation.png)
 
 The Image folder contains the pin assignment, schematic, timing summary, power summary, and utilization screenshots.
 
