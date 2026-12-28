@@ -244,7 +244,7 @@ The design is implemented on the Boolean FPGA Development Board using Xilinx Viv
 
 **FPGA Hardware Demonstration** 
 
-[▶ Watch Elevator FPGA Demonstration](Source/elevator_fpga_demo_final.mp4)
+[▶ Watch the FPGA Elevator Demonstration](Source/elevator_fpga_demo_final.mp4)
 
 **Implementation Steps:**
 1. RTL design creation.
