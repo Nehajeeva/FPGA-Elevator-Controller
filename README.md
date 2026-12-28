@@ -7,7 +7,7 @@ The system controls elevator movement between four floors based on the requested
 
 ![Boolean FPGA Board](Image/BooleanBoard.jpeg)
 
-he design is simulated using Xilinx Vivado and implemented on an FPGA development board.
+The design is simulated using Xilinx Vivado and implemented on an FPGA development board.
 
 
 ## 2. Problem Statement
@@ -219,8 +219,25 @@ end
 
 endmodule
 ```
+## 12. File Structure
+[View Project File Structure](Image/File%20Structure.png)
 
-## 12. Simulation
+## 13. Schematic View
+[View RTL Schematic](Image/Schematic.png)
+
+## 14.  Pin Assignment
+[View Pin Assignment](Image/Pin%20Assignment.png)
+
+## 15.  Resource Utilization
+[View Resource Utilization](Image/Utilization.png)
+
+## 16. Timing Summary
+[View Timing Summary](Image/Timing%20Summary.png)
+
+## 17 . Power Summary
+[View Power Summary](Image/Power%20Summary.png)
+
+## 18. Simulation
 
 Behavioral simulation is performed using Xilinx Vivado.
 
@@ -237,7 +254,7 @@ The Simulation folder also contains the behavioral waveform screenshot.
 
 **Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
 
-## 13. FPGA Implementation
+## 19. FPGA Implementation
 
 The design is implemented on the Boolean FPGA Development Board using Xilinx Vivado.
 
@@ -258,11 +275,11 @@ The design is implemented on the Boolean FPGA Development Board using Xilinx Viv
 
 The Image folder contains the pin assignment, schematic, timing summary, power summary, and utilization screenshots.
 
-## 14. Final Output
+## 20. Final Output
 
 The elevator controller demonstrates four-floor selection, controlled floor movement, and FSM-based door operations on FPGA hardware.
 
-## 15. Author
+## 21. Author
 
 **Neha J**
 
