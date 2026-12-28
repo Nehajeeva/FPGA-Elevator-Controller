@@ -217,25 +217,25 @@ begin
     #50 $finish;
 end
 
-endmodule
+endmodule ![Boolean FPGA Board](Image/BooleanBoard.jpeg)
 ```
 ## 12. File Structure
-[View Project File Structure](Image/File%20Structure.png)
+![Project File Structure](Image/File%20Structure.png)
 
 ## 13. Schematic View
-[View RTL Schematic](Image/Schematic.png)
+![RTL Schematic](Image/Schematic.png)
 
 ## 14.  Pin Assignment
-[View Pin Assignment](Image/Pin%20Assignment.png)
+![Pin Assignment](Image/Pin%20Assignment.png)
 
 ## 15.  Resource Utilization
-[View Resource Utilization](Image/Utilization.png)
+![Resource Utilization](Image/Utilization.png)
 
 ## 16. Timing Summary
-[View Timing Summary](Image/Timing%20Summary.png)
+![Timing Summary](Image/Timing%20Summary.png)
 
 ## 17 . Power Summary
-[View Power Summary](Image/Power%20Summary.png)
+![Power Summary](Image/Power%20Summary.png)
 
 ## 18. Simulation
 
