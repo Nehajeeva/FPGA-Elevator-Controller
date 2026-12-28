@@ -241,6 +241,9 @@ The Simulation folder also contains the behavioral waveform screenshot.
 ## 13. FPGA Implementation
 
 The design is implemented on the Boolean FPGA Development Board using Xilinx Vivado.
+**FPGA Hardware Demonstration** 
+
+[▶ Watch Elevator FPGA Demonstration](Source/elevator_fpga_demo_final.mp4)
 
 **Implementation Steps:**
 1. RTL design creation.
