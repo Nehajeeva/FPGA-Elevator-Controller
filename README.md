@@ -237,25 +237,25 @@ The Simulation folder also contains the behavioral waveform screenshot.
 
 **Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
 
-## 🔍 14. Schematic View
+## 🔍 13. Schematic View
 ![RTL Schematic](Image/Schematic.png)
 
-## 🔌 15. Pin Assignment
+## 🔌 14. Pin Assignment
 ![Pin Assignment](Image/Pin%20Assignment.png)
 
-## ⏱️ 16. Timing Summary
+## ⏱️ 15. Timing Summary
 ![Timing Summary](Image/Timing%20Summary.png)
 
-## ⚡ 17. Power Summary
+## ⚡ 16. Power Summary
 ![Power Summary](Image/Power%20Summary.png)
 
-## 📊 18. Resource Utilization
+## 📊 17. Resource Utilization
 ![Resource Utilization](Image/Utilization.png)
 
-## 📂 19. File Structure
+## 📂 18. File Structure
 ![Project File Structure](Image/File%20Structure.png)
 
-## 🚀 20. FPGA Implementation
+## 🚀 19. FPGA Implementation
 
 The design is implemented on the Boolean FPGA Development Board using Xilinx Vivado.
 
@@ -272,14 +272,14 @@ The design is implemented on the Boolean FPGA Development Board using Xilinx Viv
 
 The Image folder contains the pin assignment, schematic, timing summary, power summary, and utilization screenshots.
 
-### 🚀 21.  FPGA Hardware Demonstration
+### 🚀 20.  FPGA Hardware Demonstration
 [FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
 
-## 🎯 22. Final Output
+## 🎯 21. Final Output
 
 The elevator controller demonstrates four-floor selection, controlled floor movement, and FSM-based door operations on FPGA hardware.
 
-## 👩‍💻 23. Author
+## 👩‍💻 22. Author
 
 Neha J, Second-Year Electronics and Communication Engineering, Bannari Amman Institute of Technology ( [LinkedIn](https://www.linkedin.com/in/neha-jeeva-261546388/) )
 
