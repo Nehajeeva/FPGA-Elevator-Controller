@@ -93,7 +93,7 @@ The following diagram represents the state transitions of the elevator controlle
 
 ![Elevator FSM State Diagram](Image/State%20Diagram.png)
 
-## 💻 17. Design Code
+## 💻 10. Design Code
 
 ```verilog
 `timescale 1ns / 1ps
@@ -181,7 +181,7 @@ end
 endmodule
 ```
 
-## 🧪 18. Testbench Code
+## 🧪 11. Testbench Code
 
 ```verilog
 `timescale 1ns / 1ps
@@ -220,7 +220,7 @@ end
 endmodule
 ![Boolean FPGA Board](Image/BooleanBoard.jpeg)
 ```
-## 🧪 16. Simulation
+## 🧪 12. Simulation
 
 Behavioral simulation is performed using Xilinx Vivado.
 
@@ -237,25 +237,25 @@ The Simulation folder also contains the behavioral waveform screenshot.
 
 **Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
 
-## 🔍 11. Schematic View
+## 🔍 14. Schematic View
 ![RTL Schematic](Image/Schematic.png)
 
-## 🔌 12. Pin Assignment
+## 🔌 15. Pin Assignment
 ![Pin Assignment](Image/Pin%20Assignment.png)
 
-## ⏱️ 14. Timing Summary
+## ⏱️ 16. Timing Summary
 ![Timing Summary](Image/Timing%20Summary.png)
 
-## ⚡ 15. Power Summary
+## ⚡ 17. Power Summary
 ![Power Summary](Image/Power%20Summary.png)
 
-## 📊 13. Resource Utilization
+## 📊 18. Resource Utilization
 ![Resource Utilization](Image/Utilization.png)
 
-## 📂 10. File Structure
+## 📂 19. File Structure
 ![Project File Structure](Image/File%20Structure.png)
 
-## 🚀 19. FPGA Implementation
+## 🚀 20. FPGA Implementation
 
 The design is implemented on the Boolean FPGA Development Board using Xilinx Vivado.
 
@@ -272,14 +272,14 @@ The design is implemented on the Boolean FPGA Development Board using Xilinx Viv
 
 The Image folder contains the pin assignment, schematic, timing summary, power summary, and utilization screenshots.
 
-### 🚀 20.  FPGA Hardware Demonstration
+### 🚀 21.  FPGA Hardware Demonstration
 [FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
 
-## 🎯 21. Final Output
+## 🎯 22. Final Output
 
 The elevator controller demonstrates four-floor selection, controlled floor movement, and FSM-based door operations on FPGA hardware.
 
-## 👩‍💻 22. Author
+## 👩‍💻 23. Author
 
 Neha J, Second-Year Electronics and Communication Engineering, Bannari Amman Institute of Technology ( [LinkedIn](https://www.linkedin.com/in/neha-jeeva-261546388/) )
 
