@@ -111,7 +111,24 @@ The following diagram represents the state transitions of the elevator controlle
 ## ⚡ 15. Power Summary
 ![Power Summary](Image/Power%20Summary.png)
 
-## 💻 16. Design Code
+## 🧪 16. Simulation
+
+Behavioral simulation is performed using Xilinx Vivado.
+
+The simulation verifies:
+- Clock and reset operation.
+- Floor request inputs.
+- Upward and downward movement.
+- Floor transitions.
+- FSM state transitions.
+
+![Behavioural Waveform](Image/Behavioural%20Waveform.png)
+
+The Simulation folder also contains the behavioral waveform screenshot.
+
+**Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
+
+## 💻 17. Design Code
 
 ```verilog
 `timescale 1ns / 1ps
@@ -199,10 +216,6 @@ end
 endmodule
 ```
 
-### 🚀 17.  FPGA Hardware Demonstration
-[FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
-
-
 ## 🧪 18. Testbench Code
 
 ```verilog
@@ -242,24 +255,7 @@ end
 endmodule ![Boolean FPGA Board](Image/BooleanBoard.jpeg)
 ```
 
-## 🧪 19. Simulation
-
-Behavioral simulation is performed using Xilinx Vivado.
-
-The simulation verifies:
-- Clock and reset operation.
-- Floor request inputs.
-- Upward and downward movement.
-- Floor transitions.
-- FSM state transitions.
-
-![Behavioural Waveform](Image/Behavioural%20Waveform.png)
-
-The Simulation folder also contains the behavioral waveform screenshot.
-
-**Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
-
-## 🚀 20. FPGA Implementation
+## 🚀 19. FPGA Implementation
 
 The design is implemented on the Boolean FPGA Development Board using Xilinx Vivado.
 
@@ -276,11 +272,14 @@ The design is implemented on the Boolean FPGA Development Board using Xilinx Viv
 
 The Image folder contains the pin assignment, schematic, timing summary, power summary, and utilization screenshots.
 
-## 🎯 20. Final Output
+### 🚀 20.  FPGA Hardware Demonstration
+[FPGA Implementation Video](https://drive.google.com/file/d/1gtKJC8eqzxMrWRYkf503RwnomTRe09LX/view?usp=sharing)
+
+## 🎯 21. Final Output
 
 The elevator controller demonstrates four-floor selection, controlled floor movement, and FSM-based door operations on FPGA hardware.
 
-## 👩‍💻 21. Author
+## 👩‍💻 22. Author
 
 **Neha J**
 
