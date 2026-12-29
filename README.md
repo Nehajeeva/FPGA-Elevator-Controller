@@ -92,42 +92,6 @@ A clock counter controls the speed of state transitions.
 The following diagram represents the state transitions of the elevator controller.
 
 ![Elevator FSM State Diagram](Image/State%20Diagram.png)
-
-## 📂 10. File Structure
-![Project File Structure](Image/File%20Structure.png)
-
-## 🔍 11. Schematic View
-![RTL Schematic](Image/Schematic.png)
-
-## 🔌 12. Pin Assignment
-![Pin Assignment](Image/Pin%20Assignment.png)
-
-## 📊 13. Resource Utilization
-![Resource Utilization](Image/Utilization.png)
-
-## ⏱️ 14. Timing Summary
-![Timing Summary](Image/Timing%20Summary.png)
-
-## ⚡ 15. Power Summary
-![Power Summary](Image/Power%20Summary.png)
-
-## 🧪 16. Simulation
-
-Behavioral simulation is performed using Xilinx Vivado.
-
-The simulation verifies:
-- Clock and reset operation.
-- Floor request inputs.
-- Upward and downward movement.
-- Floor transitions.
-- FSM state transitions.
-
-![Behavioural Waveform](Image/Behavioural%20Waveform.png)
-
-The Simulation folder also contains the behavioral waveform screenshot.
-
-**Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
-
 ## 💻 17. Design Code
 
 ```verilog
@@ -252,7 +216,46 @@ begin
     #50 $finish;
 end
 
-endmodule ![Boolean FPGA Board](Image/BooleanBoard.jpeg)
+endmodule
+![Boolean FPGA Board](Image/BooleanBoard.jpeg)
+
+## 📂 10. File Structure
+![Project File Structure](Image/File%20Structure.png)
+
+## 🔍 11. Schematic View
+![RTL Schematic](Image/Schematic.png)
+
+## 🔌 12. Pin Assignment
+![Pin Assignment](Image/Pin%20Assignment.png)
+
+## 📊 13. Resource Utilization
+![Resource Utilization](Image/Utilization.png)
+
+## ⏱️ 14. Timing Summary
+![Timing Summary](Image/Timing%20Summary.png)
+
+## ⚡ 15. Power Summary
+![Power Summary](Image/Power%20Summary.png)
+
+## 🧪 16. Simulation
+
+Behavioral simulation is performed using Xilinx Vivado.
+
+The simulation verifies:
+- Clock and reset operation.
+- Floor request inputs.
+- Upward and downward movement.
+- Floor transitions.
+- FSM state transitions.
+
+![Behavioural Waveform](Image/Behavioural%20Waveform.png)
+
+The Simulation folder also contains the behavioral waveform screenshot.
+
+**Note:** For meaningful simulation with the short testbench duration, use a smaller `TICK` value. The hardware design uses the original `100_000_000` value for approximately one-second intervals with a 100 MHz clock.
+
+
+
 ```
 
 ## 🚀 19. FPGA Implementation
