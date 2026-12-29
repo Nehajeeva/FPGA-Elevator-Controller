@@ -218,6 +218,7 @@ end
 
 endmodule
 ![Boolean FPGA Board](Image/BooleanBoard.jpeg)
+```
 
 ## 📂 10. File Structure
 ![Project File Structure](Image/File%20Structure.png)
@@ -256,7 +257,7 @@ The Simulation folder also contains the behavioral waveform screenshot.
 
 
 
-```
+
 
 ## 🚀 19. FPGA Implementation
 
